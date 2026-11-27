@@ -1,11 +1,12 @@
 namespace enums;
 
-public enum OperatorType
-{
-    Addition,
-    Subtraction,
-    Division,
-    Multiplication,
-}
+// Day 1 Program
+// public enum OperatorType
+// {
+//     Addition,
+//     Subtraction,
+//     Division,
+//     Multiplication,
+// }
 
 
