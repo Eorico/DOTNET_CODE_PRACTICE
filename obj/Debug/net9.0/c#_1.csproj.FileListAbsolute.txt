@@ -16,3 +16,4 @@ c:\Users\Ryuken\OneDrive\Documents\CodeLessons\DOTNET\C#\c#_1\obj\Debug\net9.0\r
 c:\Users\Ryuken\OneDrive\Documents\CodeLessons\DOTNET\C#\c#_1\obj\Debug\net9.0\c#_1.pdb
 c:\Users\Ryuken\OneDrive\Documents\CodeLessons\DOTNET\C#\c#_1\obj\Debug\net9.0\c#_1.genruntimeconfig.cache
 c:\Users\Ryuken\OneDrive\Documents\CodeLessons\DOTNET\C#\c#_1\obj\Debug\net9.0\ref\c#_1.dll
+c:\Users\Ryuken\OneDrive\Documents\CodeLessons\DOTNET\C#\c#_1\obj\Debug\net9.0\c#_1.sourcelink.json

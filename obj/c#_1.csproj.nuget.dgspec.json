@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "c:\\Users\\Ryuken\\OneDrive\\Documents\\CodeLessons\\DOTNET\\C#\\c#_1\\c#_1.csproj": {}
+    "C:\\Users\\Ryuken\\OneDrive\\Documents\\CodeLessons\\DOTNET\\C#\\c#_1\\c#_1.csproj": {}
   },
   "projects": {
-    "c:\\Users\\Ryuken\\OneDrive\\Documents\\CodeLessons\\DOTNET\\C#\\c#_1\\c#_1.csproj": {
+    "C:\\Users\\Ryuken\\OneDrive\\Documents\\CodeLessons\\DOTNET\\C#\\c#_1\\c#_1.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "c:\\Users\\Ryuken\\OneDrive\\Documents\\CodeLessons\\DOTNET\\C#\\c#_1\\c#_1.csproj",
+        "projectUniqueName": "C:\\Users\\Ryuken\\OneDrive\\Documents\\CodeLessons\\DOTNET\\C#\\c#_1\\c#_1.csproj",
         "projectName": "c#_1",
-        "projectPath": "c:\\Users\\Ryuken\\OneDrive\\Documents\\CodeLessons\\DOTNET\\C#\\c#_1\\c#_1.csproj",
+        "projectPath": "C:\\Users\\Ryuken\\OneDrive\\Documents\\CodeLessons\\DOTNET\\C#\\c#_1\\c#_1.csproj",
         "packagesPath": "C:\\Users\\Ryuken\\.nuget\\packages\\",
-        "outputPath": "c:\\Users\\Ryuken\\OneDrive\\Documents\\CodeLessons\\DOTNET\\C#\\c#_1\\obj\\",
+        "outputPath": "C:\\Users\\Ryuken\\OneDrive\\Documents\\CodeLessons\\DOTNET\\C#\\c#_1\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
