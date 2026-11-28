@@ -9,4 +9,16 @@ namespace enums;
 //     Multiplication,
 // }
 
+// Day 2 Program
+public enum Gender
+{ Male, Female }
 
+public enum MenuType
+{
+    CatRegistration,
+    ViewCats,
+    SearchOrFindCat,
+    UpdateCat,
+    DeleteCat,
+    ExitProgram
+}
